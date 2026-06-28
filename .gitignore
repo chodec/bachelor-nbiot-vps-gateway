@@ -1,0 +1,8 @@
+# Ignoruj úplně všechno
+*
+
+# Výjimka: Nesmíš ignorovat samotný .gitignore
+!.gitignore
+
+# Výjimka: Sleduj pouze soubor gateway.py
+!gateway.py
